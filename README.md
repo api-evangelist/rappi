@@ -72,9 +72,10 @@ Rappi is a Colombian-founded pan-Latin American super-app headquartered in Bogot
 
 Everything profiled for Rappi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rappi/](https://apis.io/providers/rappi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Rappi Partners REST API](https://apis.io/apis/rappi/partners-api/) — The Rappi Partners REST API is the integration surface used by approved restaurants, grocery and retail merchants, and middleware/POS providers to operate…
+- [Rappi API](https://apis.io/apis/rappi/rappi-api/) — Rappi API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
 
 ### Published properties
 
@@ -85,6 +86,29 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [rappi](https://apis.io/servers/rappi/rappi/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV2RestaurantsIntegrationsPublicApiMenuResponse](https://apis.io/schemas/rappi/rappi-get-api-v2-restaurants-integrations-public-api-menu-response/)
+- [GetApiV2RestaurantsIntegrationsPublicApiOrdersOrderidEventsR](https://apis.io/schemas/rappi/rappi-get-api-v2-restaurants-integrations-public-api-orders-orderid-events-r/)
+- [GetApiV2RestaurantsIntegrationsPublicApiWebhookResponse](https://apis.io/schemas/rappi/rappi-get-api-v2-restaurants-integrations-public-api-webhook-response/)
+- [PostApiV2RestaurantsIntegrationsPublicApiWebhookResponse](https://apis.io/schemas/rappi/rappi-post-api-v2-restaurants-integrations-public-api-webhook-response/)
+- [PutApiV2RestaurantsIntegrationsPublicApiAvailabilityStoresEn2](https://apis.io/schemas/rappi/rappi-put-api-v2-restaurants-integrations-public-api-availability-stores-en2/)
+- [PutApiV2RestaurantsIntegrationsPublicApiAvailabilityStoresEn4](https://apis.io/schemas/rappi/rappi-put-api-v2-restaurants-integrations-public-api-availability-stores-en4/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rappi Context](https://apis.io/jsonld/rappi/rappi-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Rappi API Rules](https://apis.io/rules/rappi/rappi-rules/)
 
 #### Security (1)
 
@@ -97,24 +121,25 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.rappi.com/)
+- [Getting started](https://dev-portal.rappi.com/en/getting-started/)
 - [API reference](https://dev-portal.rappi.com/en/api-reference/)
 - [Blog](https://blog.rappi.com/)
 - [GitHub](https://github.com/rappiinc)
 
 ## API Evangelist rating
 
-**Kin Score 6.3** — minimal · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 6.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 1.2 |
 | Access clarity | 0.0 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 15.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,7 +152,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -139,8 +164,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rappi/](https://apis.io/providers/rappi/).
 
