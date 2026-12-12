@@ -81,6 +81,12 @@ Everything profiled for Rappi is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Rappi Webhooks](https://apis.io/asyncapis/rappi/rappi-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -110,11 +116,18 @@ Spectral rulesets for the provider's contracts.
 
 - [Rappi API Rules](https://apis.io/rules/rappi/rappi-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Rappi Authentication](https://apis.io/security/rappi/rappi-authentication/)
 - [Rappi Domain Security](https://apis.io/security/rappi/rappi-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Rappi Scopes](https://apis.io/scopes/rappi/rappi-scopes/)
 
 ## Where to find this API
 
